@@ -1,0 +1,7 @@
+{
+    "mcpServers": {
+        "code-assistant": {
+            "url": "http://localhost:8090/sse"
+        }
+    }
+}

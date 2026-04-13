@@ -1,0 +1,8 @@
+{
+    "mcpServers": {
+        "code-assistant": {
+            "url": "http://localhost:8090/sse",
+            "description": "AI Code Assistant — review, generate, test, document code"
+        }
+    }
+}

@@ -1,0 +1,11 @@
+{
+    "mcpServers": {
+        "code-assistant": {
+            "command": "java",
+            "args": ["-jar", "C:/path/to/mcp-code-assistant-1.0.0-SNAPSHOT.jar"],
+            "env": {
+                "SPRING_AI_OLLAMA_BASE_URL": "http://localhost:11434"
+            }
+        }
+    }
+}
